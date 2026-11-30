@@ -138,6 +138,10 @@ export function SiteFooter() {
             Terms
           </Link>
           <span aria-hidden>·</span>
+          <Link href="/refund" className="hover:text-pink">
+            Refund Policy
+          </Link>
+          <span aria-hidden>·</span>
           <span>{site.email}</span>
         </p>
         <p className="mt-1">
